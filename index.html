@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifa's Flora | Fresh Flower Shop</title>
+
+    <style>
+        :root {
+            --pink-primary: #ffb7c5;
+            --pink-dark: #f08080;
+            --green-leaf: #567d46;
+            --white: #ffffff;
+            --light-gray: #f9f9f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: var(--white);
+        }
+
+        header {
+            background-color: var(--white);
+            border-bottom: 2px solid var(--pink-primary);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--green-leaf);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--pink-dark);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+            url('https://images.unsplash.com/photo-1519302959554-a75be0afc82a?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--green-leaf);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        .btn-shop {
+            background-color: var(--pink-primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        .btn-shop:hover {
+            background-color: var(--pink-dark);
+        }
+
+        .products {
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            border: 1px solid #eee;
+            padding: 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product-card h3 {
+            color: var(--green-leaf);
+        }
+
+        .price {
+            color: var(--pink-dark);
+            font-weight: bold;
+        }
+
+        .add-to-cart {
+            background-color: var(--green-leaf);
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: var(--light-gray);
+            padding: 30px;
+            text-align: center;
+            border-top: 5px solid var(--green-leaf);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌸 Lifa's Flora</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">Cart</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Welcome to Our Online Store</h1>
+        <p>Bringing the beauty of nature right to your doorstep.</p>
+        <a href="#products" class="btn-shop">Shop Now</a>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Classic Collection</h2>
+
+        <div class="product-grid">
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?auto=format&fit=crop&q=60&w=500" alt="Red Rose">
+                <h3>Classic Red Rose</h3>
+                <p class="price">₹75,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+                <img src="https://media.istockphoto.com/id/1475091580/photo/bouquet-of-beautiful-white-tulips-close-up.jpg?s=612x612&w=0&k=20&c=bfQCiJJqEEChUo6KNCFs-jetFZPL49jOOIz9zsVp6Cw=" alt="White Tulip">
+                <h3>Pure White Tulip</h3>
+                <p class="price">₹120,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&q=60&w=500" alt="Sunflower">
+                <h3>Morning Sunflower</h3>
+                <p class="price">₹50,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&q=60&w=500" alt="Pink Lily">
+                <h3>Elegant Pink Lily</h3>
+                <p class="price">₹95,000</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Contact Us: +62 812 3456 7890 | Email: hello@lifasflora.com</p>
+    <p>&copy; 2024 Lifa's Flora. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
